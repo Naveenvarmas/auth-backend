@@ -74,6 +74,7 @@ export const registerUser= async (req,res)=>{
         phone: user.phone,
         city: user.city,
         education: user.education,
+        role:user.role,
 
     }
    })
@@ -137,6 +138,7 @@ export const loginUser = async (req,res)=>{
         phone: user.phone,
         city: user.city,
         education: user.education,
+        role:user.role,
       },
     });
   } catch (error) {
