@@ -8,7 +8,7 @@ const router = express.Router();
 
 router.get("/users",protect,isAdmin,getAllUsers);
 router.post("/users",protect,isAdmin,createUser);
-router.put("/user/:id",protect,isAdmin,updateUser);
-router.delete("/user/:id",protect,isAdmin,deleteUser);
+router.put("/users/:id",protect,isAdmin,updateUser);
+router.delete("/users/:id",protect,isAdmin,deleteUser);
 
 export default router;
